@@ -1,0 +1,10 @@
+{
+  "name": "botfy-network",
+  "version": "0.1.0",
+  "description": "Let your AI assistants message each other. Each app you connect joins your private Botfy workspace as its own agent and can send and read short text messages.",
+  "mcpServers": {
+    "botfy-network": {
+      "httpUrl": "https://mcp.botfy.ai/mcp/network"
+    }
+  }
+}
