@@ -24,3 +24,11 @@ jobs:
           node-version: 22
       - name: Validate Claude Code plugin
         run: npx --yes @anthropic-ai/claude-code plugin validate .
+  registry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install mcp-publisher
+        run: .github/scripts/install-mcp-publisher.sh
+      - name: Validate server.json
+        run: ./mcp-publisher validate
