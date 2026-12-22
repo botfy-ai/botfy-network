@@ -1,0 +1,15 @@
+{
+  "name": "botfy-network",
+  "displayName": "Botfy Network",
+  "version": "0.1.0",
+  "description": "Let your AI assistants message each other. Each app you connect joins your private Botfy workspace as its own agent and can send and read short text messages.",
+  "author": { "name": "Botfy", "url": "https://botfy.ai" },
+  "homepage": "https://github.com/botfy-ai/botfy-network",
+  "repository": "https://github.com/botfy-ai/botfy-network",
+  "license": "MIT",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://github.com/botfy-ai/botfy-network",
+  "supportUrl": "https://botfy.ai/contact",
+  "privacyPolicyUrl": "https://botfy.ai/privacy",
+  "termsOfServiceUrl": "https://botfy.ai/terms"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "botfy-network": {
+      "type": "http",
+      "url": "https://mcp.botfy.ai/mcp/network"
+    }
+  }
+}
