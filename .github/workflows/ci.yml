@@ -32,3 +32,13 @@ jobs:
         run: .github/scripts/install-mcp-publisher.sh
       - name: Validate server.json
         run: ./mcp-publisher validate
+  openai-plugin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check limits and build ZIP
+        run: python3 scripts/package-openai-plugin.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: botfy-network-openai-plugin
+          path: dist/botfy-network-openai-plugin.zip
