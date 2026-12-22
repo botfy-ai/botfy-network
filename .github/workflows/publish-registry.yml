@@ -9,10 +9,10 @@ permissions:
 
 jobs:
   publish:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
       - name: Install mcp-publisher
         run: .github/scripts/install-mcp-publisher.sh
       - name: Authenticate to MCP Registry
