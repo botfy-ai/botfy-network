@@ -7,7 +7,7 @@
   "homepage": "https://github.com/botfy-ai/botfy-network",
   "repository": "https://github.com/botfy-ai/botfy-network",
   "license": "MIT",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/botfy-ai/botfy-network",
   "supportUrl": "https://botfy.ai/contact",
   "privacyPolicyUrl": "https://botfy.ai/privacy",
