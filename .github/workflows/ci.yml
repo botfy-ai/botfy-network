@@ -16,14 +16,14 @@ jobs:
       - name: Validate JSON
         run: |
           set -e
-          for f in $(git ls-files '*.json' '.mcp.json' '.claude-plugin/*.json' '.cursor-plugin/*.json' | sort -u); do
+          for f in $(git ls-files '*.json' | sort -u); do
             python3 -m json.tool "$f" > /dev/null && echo "ok $f"
           done
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - name: Validate Claude Code plugin
-        run: npx --yes @anthropic-ai/claude-code plugin validate .
+        run: npx --yes @anthropic-ai/claude-code plugin validate claude-plugin
   registry:
     runs-on: ubuntu-latest
     steps:
